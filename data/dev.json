@@ -1,0 +1,8 @@
+{
+  "users": {
+    "student": {
+        "username": "username",
+        "password": "password"
+        }
+    }
+}
